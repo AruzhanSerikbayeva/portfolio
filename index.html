@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aruzhan Serikbayeva — Research Portfolio</title>
+<meta name="description" content="Research portfolio of Aruzhan Serikbayeva: adaptive cognitive assessment (TalentGrow) and multimodal stress detection. Application to the MIT Media Lab, Program in Media Arts and Sciences.">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<aside class="rail" aria-label="Sections">
+  <div class="who">Aruzhan Serikbayeva</div>
+  <div class="what">Research portfolio<br>MIT Media Lab · MAS</div>
+  <nav id="nav">
+    <a href="#about"><span class="n">01</span>About</a>
+    <a href="#alignment"><span class="n">02</span>Research alignment</a>
+    <a href="#talentgrow"><span class="n">03</span>TalentGrow</a>
+    <a class="sub" href="#tg-architecture">System</a>
+    <a class="sub" href="#tg-assessment">Assessment and design</a>
+    <a class="sub" href="#tg-demos">Interactive demonstrations</a>
+    <a class="sub" href="#tg-limits">Limitations and connections</a>
+    <a href="#stress"><span class="n">04</span>Stress detection</a>
+    <a href="#future"><span class="n">05</span>Research questions</a>
+    <a href="#materials"><span class="n">06</span>Materials and links</a>
+  </nav>
+  <div class="foot">Almaty, Kazakhstan<br>Application 2026
+    <a href="#materials">Links to demo, code, video</a>
+  </div>
+</aside>
+<div class="topbar" aria-label="Sections">
+  <b>A. Serikbayeva</b>
+  <a href="#about">About</a><a href="#alignment">Alignment</a><a href="#talentgrow">TalentGrow</a><a href="#tg-demos">Demos</a><a href="#stress">Stress</a><a href="#future">Questions</a><a href="#materials">Links</a>
+</div>
+
+<main>
+
+<!-- ============================================================ 01 ABOUT -->
+<section class="page hero" id="about">
+  <div class="wrap">
+    <div class="mast"><span><b>Research portfolio</b> · Program in Media Arts and Sciences</span><span>01 / About</span></div>
+    <h1 class="rv">I build systems that measure how people think, and then test whether the <em>measurement is true</em>.</h1>
+    <p class="lead q rv">My question: when a child's score on an adaptive task goes up, has she learned something she can use elsewhere, or only learned the task and the system around it?</p>
+    <div class="groups-line rv">
+      <a class="tag cy" href="#alignment"><i class="dot"></i>Cyborg Psychology</a>
+      <a class="tag ro" href="#alignment"><i class="dot"></i>Personal Robots</a>
+      <a class="tag mu" href="#alignment"><i class="dot"></i>Multisensory Intelligence</a>
+    </div>
+
+    <div class="grid g-7-5 cols">
+      <div class="rv">
+        <div class="kicker"><i></i>Who I am</div>
+        <p>I am a software and data engineer from Almaty with a B.Sc. in Information Systems from Kazakh-British Technical University (KBTU). Since August 2025 I have worked at KPMG, first as a trainee and now as a Junior Software and Data Engineer, building data pipelines for teams in eleven countries.</p>
+        <p>I grew up between three languages. A child here may speak Kazakh at home, Russian in the courtyard and English in class, while the instruments used to describe how that child thinks were normed elsewhere, on children with a different linguistic life. That gap is why I built TalentGrow, an adaptive cognitive assessment platform in Kazakh, Russian and English, as its founder and main developer.</p>
+        <p>The project changed what I care about. I started by wanting to measure ability. I ended up more interested in what the measurement leaves out: whether a rising score is learning or familiarity, what a companion character does to a child's effort, and how much a single signal can honestly say about a person.</p>
+      </div>
+      <div class="rv">
+        <div class="kicker"><i></i>In brief</div>
+        <dl class="kv">
+          <dt>Education</dt><dd>B.Sc. Information Systems, KBTU, Almaty. Full state grant. Altyn Belgi distinction at school.</dd>
+          <dt>Work</dt><dd>KPMG, Junior Software and Data Engineer (data engineering, analytics, English-language teams).</dd>
+          <dt>Builds</dt><dd>Full-stack systems in TypeScript and PostgreSQL; psychometric simulation; ML in Python; test-driven research infrastructure.</dd>
+          <dt>Interests</dt><dd>Human-centred AI, cognitive development, behavioural measurement, multimodal intelligence.</dd>
+          <dt>Languages</dt><dd>Kazakh, Russian, English, in daily use.</dd>
+          <dt>Recognition</dt><dd>TalentGrow: Top 12 of Women Startup 2026 from more than 1,000 applicants. Stress detection: Best Social Project nomination.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="facts rv" aria-label="The state of the work in four numbers">
+      <div><b>10</b><span>adaptive cognitive games, each built on a classic paradigm</span></div>
+      <div><b>3</b><span>languages in every screen and report: Kazakh, Russian, English</span></div>
+      <div><b>851</b><span>automated tests that every scoring rule must pass</span></div>
+      <div><b>0</b><span>children tested so far. Everything reported here is simulated or software-verified, and is labelled as such</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 02 ALIGNMENT -->
+<section class="page" id="alignment">
+  <div class="wrap">
+    <div class="mast"><span><b>How to read this portfolio</b></span><span>02 / Research alignment</span></div>
+    <div class="grid g-7-5">
+      <h2 class="rv">Two projects, three groups, one question about measurement.</h2>
+      <p class="lead rv">Neither project implements the research of these groups. Each one led me to a question that the group studies with far better tools than I have. The map shows which part of my work points where.</p>
+    </div>
+
+    <div class="map map-desktop rv" id="map" aria-label="Map from research groups to projects">
+      <svg viewBox="0 0 1080 380" role="img" aria-label="Cyborg Psychology and Personal Robots connect to TalentGrow. Multisensory Intelligence connects to the stress detection system and to the on-device sensing in TalentGrow.">
+        <path class="lnk cy" d="M300 62 C 520 62, 560 120, 760 120"/>
+        <path class="lnk ro" d="M300 190 C 520 190, 560 150, 760 150"/>
+        <path class="lnk mu" d="M300 318 C 520 318, 560 300, 760 300"/>
+        <path class="lnk mu" d="M300 318 C 540 318, 600 190, 760 180" stroke-dasharray="5 5"/>
+        <g class="node cy" data-g="cy" data-go="#tg-cyborg" tabindex="0"><rect x="0" y="20" width="300" height="84" rx="6"/><text class="m" x="20" y="44">GROUP · PAT PATARANUTAPORN</text><text class="t" x="20" y="70">Cyborg Psychology</text><text class="s" x="20" y="90">How AI changes thinking and learning</text></g>
+        <g class="node ro" data-g="ro" data-go="#tg-robots" tabindex="0"><rect x="0" y="148" width="300" height="84" rx="6"/><text class="m" x="20" y="172">GROUP · CYNTHIA BREAZEAL</text><text class="t" x="20" y="198">Personal Robots</text><text class="s" x="20" y="218">Social companions that help people learn</text></g>
+        <g class="node mu" data-g="mu" data-go="#stress-connection" tabindex="0"><rect x="0" y="276" width="300" height="84" rx="6"/><text class="m" x="20" y="300">GROUP · PAUL PU LIANG</text><text class="t" x="20" y="326">Multisensory Intelligence</text><text class="s" x="20" y="346">Foundations of multimodal, multisensory AI</text></g>
+        <g class="node cy ro mu" data-go="#talentgrow" tabindex="0"><rect x="760" y="76" width="320" height="130" rx="6"/><text class="m" x="780" y="102">PROJECT 1 · FOUNDER AND MAIN DEVELOPER</text><text class="t" x="780" y="130">TalentGrow</text><text class="s" x="780" y="152">Adaptive cognitive assessment, ages 5 to adult</text><text class="s" x="780" y="170">Measurement vs. practice · animal companions</text><text class="s" x="780" y="188">On-device vision check</text></g>
+        <g class="node mu" data-go="#stress" tabindex="0"><rect x="760" y="254" width="320" height="94" rx="6"/><text class="m" x="780" y="280">PROJECT 2 · TEAM LEAD</text><text class="t" x="780" y="308">Student stress detection</text><text class="s" x="780" y="330">Lifestyle data + voice, 1D-CNN, late fusion</text></g>
+        <text x="530" y="52" font-size="11" font-family="Plex Mono" fill="#6f6a5f" text-anchor="middle">performance vs. learning</text>
+        <text x="530" y="182" font-size="11" font-family="Plex Mono" fill="#6f6a5f" text-anchor="middle">companions and engagement</text>
+        <text x="530" y="334" font-size="11" font-family="Plex Mono" fill="#6f6a5f" text-anchor="middle">aligning heterogeneous signals</text>
+      </svg>
+    </div>
+
+    <div class="grid g3 align">
+      <article style="--c: var(--cy)" class="rv" id="al-cy">
+        <span class="tag cy">Cyborg Psychology</span>
+        <div class="pi" style="margin-top:10px">Prof. Pat Pataranutaporn</div>
+        <h3>→ TalentGrow</h3>
+        <p class="their">The group studies how AI systems affect human thinking, emotion and behaviour, and designs systems that support judgment and learning instead of replacing them.</p>
+        <ul>
+          <li>Cognitive assessment and actual practice are kept as two separate modes that never share data.</li>
+          <li>A rising score may be development or familiarity with the system. The platform records prior practice so the two can be told apart later.</li>
+          <li>The practice mode runs near 85% correct; the measurement mode near 71%. Both were checked by simulation.</li>
+          <li>The system adapts to the person on every trial, which makes it a small case of human–AI co-adaptation.</li>
+        </ul>
+        <p class="small" style="margin-top:12px"><a href="#tg-cyborg">Read the connection →</a></p>
+      </article>
+      <article style="--c: var(--ro)" class="rv" id="al-ro">
+        <span class="tag ro">Personal Robots</span>
+        <div class="pi" style="margin-top:10px">Prof. Cynthia Breazeal</div>
+        <h3>→ TalentGrow</h3>
+        <p class="their">The group builds socially engaging robots and interactive technologies that help people learn, connect and stay well, including long-term learning companions for children.</p>
+        <ul>
+          <li>Each of the ten game worlds has an animal keeper who becomes the child's friend when the world is finished.</li>
+          <li>Friendship is tied to finishing, never to score, speed or streaks.</li>
+          <li>Companions are screen characters with fixed behaviour. How a responsive companion would change a child's effort is an open question I want to study.</li>
+        </ul>
+        <p class="small" style="margin-top:12px"><a href="#tg-robots">Read the connection →</a></p>
+      </article>
+      <article style="--c: var(--mu)" class="rv" id="al-mu">
+        <span class="tag mu">Multisensory Intelligence</span>
+        <div class="pi" style="margin-top:10px">Prof. Paul Pu Liang</div>
+        <h3>→ Stress detection</h3>
+        <p class="their">The group studies the foundations of multisensory AI: integration, alignment and generalisation across heterogeneous signals, from sensor to deployment.</p>
+        <ul>
+          <li>Two sources: daily-life variables and voice features, joined by late fusion.</li>
+          <li>A deep 1D-CNN on 60 MFCC features for the voice stream.</li>
+          <li>The two datasets describe different people, so the modalities were never aligned. This is the main limitation and the main lesson.</li>
+          <li>Camera- and device-based sensing is an exploratory direction, not an implemented model.</li>
+        </ul>
+        <p class="small" style="margin-top:12px"><a href="#stress-connection">Read the connection →</a></p>
+      </article>
+    </div>
+
+    <div class="status-legend rv">
+      <span>Every claim in this portfolio carries one of four labels:</span>
+      <span class="tag s-impl">Implemented</span><span class="tag s-sim">Simulated</span><span class="tag s-off">Built, switched off</span><span class="tag s-plan">Planned</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 03 TALENTGROW -->
+<section class="page" id="talentgrow">
+  <div class="wrap">
+    <div class="mast"><span><b>Project 1</b> · Founder and main developer · 2026</span><span>03 / TalentGrow</span></div>
+    <div class="grid g-7-5">
+      <div>
+        <h2 class="rv">TalentGrow: ten short games in place of an hour with an examiner.</h2>
+        <p class="lead rv" style="margin-top:22px">An adaptive cognitive assessment and development platform for people from age five to adulthood, in Kazakh, Russian and English.</p>
+      </div>
+      <dl class="kv rv">
+        <dt>My role</dt><dd>Method, specification, architecture and implementation. I am the founder and the main developer.</dd>
+        <dt>Stack</dt><dd>TypeScript, React, Canvas, Fastify, PostgreSQL.</dd>
+        <dt>Status</dt><dd>Working, deployed system. Not yet piloted with children. No accuracy is claimed.</dd>
+        <dt>Recognition</dt><dd>Top 12 of Women Startup 2026 (1,000+ applicants).</dd>
+      </dl>
+    </div>
+
+    <figure class="rv" style="margin-top:40px">
+      <div class="shot"><img src="assets/img/hub.webp" alt="The player's home screen in TalentGrow: ten game cards, the shelf of animal friends, extra quests and the Eye Expedition." width="1200" height="1042"></div>
+      <figcaption>The player's home screen, captured from the running system. Ten games, a shelf of friends still to be met, optional quests and the vision check. There are no points tables, streaks or leaderboards.</figcaption>
+    </figure>
+
+    <div class="grid g2" style="margin-top:20px">
+      <div class="rv">
+        <h3><span class="sec-letter">A · THE PROBLEM</span>Measuring performance is not the same as supporting development.</h3>
+        <p>A cognitive test produces a number at one moment. A parent or teacher wants something else: to know what a child can do, and whether it is growing. The two come apart quickly. A child who plays the same kind of task every week gets better at that task. Whether anything transfers is a separate, harder question.</p>
+        <p>Most products in this space blur the two. They let children practise on the same items that measure them, and report the rising score as growth. I wanted a system in which the difference could at least be observed.</p>
+      </div>
+      <div class="rv">
+        <h3><span class="sec-letter">B · RESEARCH QUESTION</span>Is a higher score transferable learning, or familiarity with the instrument?</h3>
+        <p>Stated as something testable: if a child trains on an adaptive task and her score rises, does her performance also rise on an untrained task that draws on the same ability, and does it stay after a delay?</p>
+        <p>TalentGrow cannot answer this yet. What it does is keep the evidence clean: training and measurement are separate modes with separate storage, every measurement carries a count of prior practice, and change between sessions is reported only when it exceeds measurement error.</p>
+        <p class="small"><a href="#tg-demos">Try the transfer demonstration ↓</a></p>
+      </div>
+    </div>
+
+    <!-- C. architecture -->
+    <h3 id="tg-architecture" class="rv"><span class="sec-letter">C · SYSTEM ARCHITECTURE</span>From one tap to one sentence in a report.</h3>
+    <p class="rv">Select a stage to see what it does. The server recomputes every stage from the raw trial list; the browser is never trusted for a score.</p>
+    <div class="arch rv">
+      <svg viewBox="0 0 720 430" id="arch" role="img" aria-label="Architecture: player, games, adaptive engine and trial log on the device; validity, features, age norms, ability estimates, index and signals, report builder on the server; readers at the end.">
+        <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#15140f"/></marker></defs>
+        <rect class="zone" x="6" y="26" width="708" height="112" rx="6"/><text class="zl" x="18" y="18">On the device</text>
+        <rect class="zone" x="6" y="176" width="708" height="112" rx="6"/><text class="zl" x="18" y="168">On the server · pure functions</text>
+        <rect class="zone" x="6" y="326" width="708" height="96" rx="6"/><text class="zl" x="702" y="318" text-anchor="end">Around everything</text>
+        <g class="n on" data-k="player"><rect x="22" y="50" width="150" height="64" rx="5"/><text x="36" y="78">Player</text><text class="u" x="36" y="97">age 5 to adult</text></g>
+        <g class="n" data-k="games"><rect x="196" y="50" width="150" height="64" rx="5"/><text x="210" y="78">Ten games</text><text class="u" x="210" y="97">canvas, 3 languages</text></g>
+        <g class="n" data-k="adaptive"><rect x="370" y="50" width="150" height="64" rx="5"/><text x="384" y="78">Adaptive engine</text><text class="u" x="384" y="97">2-down / 1-up</text></g>
+        <g class="n" data-k="log"><rect x="544" y="50" width="150" height="64" rx="5"/><text x="558" y="78">Trial log</text><text class="u" x="558" y="97">level, correct, time</text></g>
+        <path class="ar" d="M172 82h24M346 82h24M520 82h24" marker-end="url(#ah)"/>
+        <path class="ar" d="M619 114v40H97v46" marker-end="url(#ah)"/>
+        <g class="n" data-k="validity"><rect x="22" y="200" width="122" height="64" rx="5"/><text x="34" y="228">Validity</text><text class="u" x="34" y="247">exclude, not hide</text></g>
+        <g class="n" data-k="features"><rect x="160" y="200" width="122" height="64" rx="5"/><text x="172" y="228">Features</text><text class="u" x="172" y="247">θ, accuracy, speed</text></g>
+        <g class="n" data-k="norms"><rect x="298" y="200" width="122" height="64" rx="5"/><text x="310" y="228">Age norms</text><text class="u" x="310" y="247">z by month of age</text></g>
+        <g class="n" data-k="factors"><rect x="436" y="200" width="122" height="64" rx="5"/><text x="448" y="228">Abilities</text><text class="u" x="448" y="247">Bayesian, CHC</text></g>
+        <g class="n" data-k="signals"><rect x="574" y="200" width="122" height="64" rx="5"/><text x="586" y="228">Index, signals</text><text class="u" x="586" y="247">threshold rules</text></g>
+        <path class="ar" d="M144 232h16M282 232h16M420 232h16M558 232h16" marker-end="url(#ah)"/>
+        <g class="n" data-k="report"><rect x="22" y="346" width="200" height="56" rx="5"/><text x="34" y="370">Report builder</text><text class="u" x="34" y="388">5 readers, screen and PDF</text></g>
+        <g class="n" data-k="privacy"><rect x="260" y="346" width="200" height="56" rx="5"/><text x="272" y="370">Consent and privacy</text><text class="u" x="272" y="388">roles, pseudonyms, audit</text></g>
+        <g class="n" data-k="research"><rect x="498" y="346" width="200" height="56" rx="5"/><text x="510" y="370">Research tooling</text><text class="u" x="510" y="388">norms, reliability, validation</text></g>
+        <path class="ar" d="M635 264v50H122v32" marker-end="url(#ah)"/>
+      </svg>
+      <aside class="card" id="arch-panel" aria-live="polite"></aside>
+    </div>
+
+    <!-- D. assessment -->
+    <h3 id="tg-assessment" class="rv"><span class="sec-letter">D · COGNITIVE ASSESSMENT</span>What is measured, and with which model.</h3>
+    <div class="grid g2">
+      <div class="rv">
+        <p><b>The CHC framework.</b> The Cattell–Horn–Carroll model describes cognition as a set of broad abilities, such as fluid reasoning, short-term memory and processing speed. It is the common reference for modern ability batteries. In TalentGrow each game is a classic experimental paradigm and is treated as a noisy indicator of one or two CHC abilities.</p>
+        <p><b>From taps to an estimate.</b> A game raises the level after two correct answers in a row and lowers it after one error. The level at which the player settles is converted into a score relative to people of the same age in months. A Bayesian update then combines the games into ability estimates. Every estimate is shown with an 80% interval; a single game moves the estimate only part of the way.</p>
+        <p><b>The 3PL model.</b> The three-parameter logistic model gives the probability of a correct answer from ability θ, item difficulty <i>b</i>, discrimination <i>a</i> and a guessing floor <i>c</i> (one over the number of answer options). In TalentGrow it is implemented for item calibration and for a computerised-adaptive mode. <span class="tag s-off">Built, switched off</span></p>
+        <p class="small">Why switched off: in simulation the adaptive mode estimated ability worse than the simple staircase in all five games tested, so the staircase remains in live use. I report this because a negative result from my own simulation is part of the work.</p>
+      </div>
+      <div class="rv">
+        <table>
+          <thead><tr><th>Game</th><th>Paradigm</th><th>CHC ability</th></tr></thead>
+          <tbody>
+            <tr><td>Reaction Storm</td><td>Go / no-go</td><td>Gs, Gps, EF</td></tr>
+            <tr><td>Memory Matrix</td><td>Corsi blocks</td><td>Gsm</td></tr>
+            <tr><td>Pattern Prophet</td><td>Matrix reasoning</td><td>Gf</td></tr>
+            <tr><td>Word Weaver</td><td>Lexical decision</td><td>Gc, Glr</td></tr>
+            <tr><td>Social Mirror</td><td>Emotion, false belief</td><td>ToM, EP</td></tr>
+            <tr><td>Shadow Architect</td><td>Mental rotation</td><td>Gv</td></tr>
+            <tr><td>Frequency Finder</td><td>Same / different</td><td>Ga</td></tr>
+            <tr><td>Number Architect</td><td>Quantity, arithmetic</td><td>Gq</td></tr>
+            <tr><td>Chaos Controller</td><td>Dual task</td><td>Gs</td></tr>
+            <tr><td>Memory Palace</td><td>Delayed recall</td><td>Glr, Gv</td></tr>
+          </tbody>
+        </table>
+        <p class="small" style="margin-top:10px">Gf fluid reasoning · Gc knowledge · Gv visual · Ga auditory · Gs speed · Gps psychomotor speed · Gsm short-term memory · Glr retrieval · Gq quantitative · EF executive function · ToM theory of mind · EP emotion perception. The loadings are my priors, to be replaced by factor analysis on pilot data.</p>
+      </div>
+    </div>
+
+    <div class="games rv" aria-label="The ten games, captured from the running system">
+      <figure><img src="assets/img/game-reaction_storm.webp" alt="Reaction Storm"><figcaption><b>Reaction Storm</b>go / no-go</figcaption></figure>
+      <figure><img src="assets/img/game-memory_matrix.webp" alt="Memory Matrix"><figcaption><b>Memory Matrix</b>Corsi blocks</figcaption></figure>
+      <figure><img src="assets/img/game-pattern_prophet.webp" alt="Pattern Prophet"><figcaption><b>Pattern Prophet</b>matrices</figcaption></figure>
+      <figure><img src="assets/img/game-word_weaver.webp" alt="Word Weaver"><figcaption><b>Word Weaver</b>lexical decision</figcaption></figure>
+      <figure><img src="assets/img/game-social_mirror.webp" alt="Social Mirror"><figcaption><b>Social Mirror</b>emotion, false belief</figcaption></figure>
+      <figure><img src="assets/img/game-shadow_architect.webp" alt="Shadow Architect"><figcaption><b>Shadow Architect</b>mental rotation</figcaption></figure>
+      <figure><img src="assets/img/game-frequency_finder.webp" alt="Frequency Finder"><figcaption><b>Frequency Finder</b>same / different</figcaption></figure>
+      <figure><img src="assets/img/game-number_architect.webp" alt="Number Architect"><figcaption><b>Number Architect</b>quantity</figcaption></figure>
+      <figure><img src="assets/img/game-chaos_controller.webp" alt="Chaos Controller"><figcaption><b>Chaos Controller</b>dual task</figcaption></figure>
+      <figure><img src="assets/img/game-memory_palace.webp" alt="Memory Palace"><figcaption><b>Memory Palace</b>delayed recall</figcaption></figure>
+    </div>
+
+    <!-- 3PL demo -->
+    <div class="demo rv" id="demo-3pl">
+      <header><span class="ttl">Psychometric model · 3PL</span><span class="flag">Interactive · the formula as implemented</span></header>
+      <div class="body split">
+        <div class="ctrl">
+          <p style="font-family:var(--serif);font-size:19px;margin:0">P(correct) = <i>c</i> + (1 − <i>c</i>) / (1 + e<sup>−<i>a</i>(θ − <i>b</i>)</sup>)</p>
+          <label><span>Discrimination <i>a</i></span><output id="o-a">1.2</output><input type="range" id="i-a" min="0.4" max="2.5" step="0.1" value="1.2"></label>
+          <label><span>Difficulty <i>b</i> (level)</span><output id="o-b">5</output><input type="range" id="i-b" min="1" max="10" step="0.5" value="5"></label>
+          <label><span>Guessing <i>c</i> = 1 / options</span><output id="o-c">0.25</output><input type="range" id="i-c" min="0" max="0.5" step="0.05" value="0.25"></label>
+          <p class="small" style="margin:0">Solid line: probability of a correct answer. Dashed line: Fisher information, which shows where this item tells the most about a person. Guessing lowers and shifts it.</p>
+        </div>
+        <svg class="chart" id="c-3pl" viewBox="0 0 560 300" role="img" aria-label="Item characteristic curve and information curve"></svg>
+      </div>
+      <footer>In TalentGrow: <i>a</i> = 1.2 (project value), <i>b</i> = level 1–10, <i>c</i> = one over the real number of answer options at that level.</footer>
+    </div>
+
+    <!-- E. experimental design -->
+    <h3 class="rv"><span class="sec-letter">E · EXPERIMENTAL DESIGN</span>What has been tested, and on whom: so far, on simulated players only.</h3>
+    <p class="rv">No child has been assessed for research purposes. The evidence below comes from simulation and from automated tests of the software. Each row states what was simulated and what the result does and does not show.</p>
+    <table class="rv" style="margin-top:14px">
+      <thead><tr><th style="width:23%">Study</th><th style="width:27%">Simulated sample</th><th>Result</th><th style="width:15%">Label</th></tr></thead>
+      <tbody>
+        <tr><td>Adaptive item selection (3PL) against the staircase</td><td>800 simulated children at each of four ages (7, 9, 12, 15); five games; four selection rules</td><td>The adaptive mode was less accurate than the staircase in all five games. It was switched off. The simulation is optimistic for the adaptive mode, because the simulated truth uses the same model.</td><td><span class="tag s-sim">Simulated</span></td></tr>
+        <tr><td>Operating point of the two modes</td><td>6 simulated learners × 20,000 trials per rule</td><td>Measurement rule settles at 69–70% correct (theory 70.7%). Practice rule settles at 83% (theory 84.1%).</td><td><span class="tag s-sim">Simulated</span></td></tr>
+        <tr><td>Vision estimate per eye</td><td>2,000 synthetic people aged 12–39 with known refraction</td><td>99% of myopic eyes flagged; true value inside the reported range in 98%; 4.5% false "minus" in normal eyes. Farsightedness is found in about one third of cases.</td><td><span class="tag s-sim">Simulated</span></td></tr>
+        <tr><td>Software correctness</td><td>851 automated tests (483 server, 368 client)</td><td>Every scoring rule, threshold and report template is checked on each change. The client and server compute the same ability value from the same trials.</td><td><span class="tag s-impl">Implemented</span></td></tr>
+        <tr><td>Norms, reliability, validity with children</td><td>None yet</td><td>The reference norms are my provisional estimates. Tools for calibration, retest reliability and validation are built and refuse to print a statistic for fewer than 30 cases.</td><td><span class="tag s-plan">Planned</span></td></tr>
+      </tbody>
+    </table>
+    <div class="note warn rv">Simulated results are not educational or clinical validation. They show that the procedures behave as designed under stated assumptions. They say nothing yet about real children.</div>
+
+    <!-- features -->
+    <h3 class="rv"><span class="sec-letter">THE WHOLE SYSTEM</span>Everything the platform does, with its status.</h3>
+    <p class="rv">Open a group to see its functions. Nothing here is a mock-up: each line is either running in the deployed system, built and deliberately switched off, or planned.</p>
+    <div class="features rv" id="features"></div>
+
+    <div class="grid g2" style="margin-top:36px">
+      <figure class="rv"><div class="shot light"><img src="assets/img/report.webp" alt="The teacher's report: summary, abilities and interests, possible conditions with frequencies, the overall index with its interval."></div><figcaption>A report for a teacher, from the running system with synthetic data. It opens with a five-line summary; every number has an interval; the page states that the signals are not diagnoses.</figcaption></figure>
+      <div class="grid" style="gap:20px;align-content:start">
+        <figure class="rv"><div class="shot"><img src="assets/img/checkin.webp" alt="State check-in before play: tired, hungry, mood on a scale from 0 to 10."></div><figcaption>Before playing, the child marks tiredness, hunger and mood. These are stored as context and never change a score.</figcaption></figure>
+        <figure class="rv"><div class="shot"><img src="assets/img/interests.webp" alt="Interest survey: activities rated like, not sure, do not like."></div><figcaption>The two-minute interest survey. The report then places "goes well" next to "is liked".</figcaption></figure>
+        <figure class="rv"><div class="shot"><img src="assets/img/island.webp" alt="The Island story map: the same ten games as missions."></div><figcaption>The Island: the same ten games as missions of one story. A second story is a rainy-night detective case.</figcaption></figure>
+      </div>
+    </div>
+
+    <!-- demos -->
+    <h3 id="tg-demos" class="rv"><span class="sec-letter">INTERACTIVE DEMONSTRATIONS</span>Three things you can try on this page.</h3>
+    <p class="rv">These run in your browser. The first uses the same adaptive rule as the platform, written again for this page. The second and third are simulations with stated assumptions. None of them is a validated model.</p>
+
+    <div class="demo rv" id="demo-game">
+      <header><span class="ttl">1 · A representative game with adaptive difficulty</span>
+        <span class="seg" role="group" aria-label="Mode"><button id="m-meas" aria-pressed="true">Measurement · 2 up, 1 down</button><button id="m-train" aria-pressed="false">Practice · 4 up, 1 down</button></span></header>
+      <div class="body split">
+        <div>
+          <div class="board" id="board" aria-label="Memory game: watch the stones light up, then tap them in the same order"><div class="msg" id="g-msg"></div><div class="start" id="g-start"><button class="btn solid" id="g-go">Play it yourself</button></div></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px" class="no-print">
+            <button class="btn sm" id="g-sim">Let a simulated player play 60 trials</button>
+            <button class="btn sm" id="g-reset">Reset</button>
+            <label class="small" style="display:flex;gap:8px;align-items:center">simulated ability <input type="range" id="g-ability" min="2" max="8" step="0.5" value="5" style="accent-color:#15140f"><output id="g-ab-o" class="mono">5</output></label>
+          </div>
+        </div>
+        <div>
+          <svg class="chart" id="c-stair" viewBox="0 0 560 250" role="img" aria-label="Level by trial"></svg>
+          <div class="readout">
+            <div><b id="r-level">2</b><span>current level</span></div>
+            <div><b id="r-trials">0</b><span>trials</span></div>
+            <div><b id="r-hit">–</b><span>correct</span></div>
+            <div><b id="r-theta">–</b><span>ability level</span></div>
+          </div>
+        </div>
+      </div>
+      <footer>A sequence of stones lights up; repeat it in order. The level is the sequence length minus one. Ability level = mean level at the last six reversals, as in the platform. Switch the mode and run the simulated player again: the same person settles at a different share of correct answers, about 71% or about 84%.</footer>
+    </div>
+
+    <div class="demo rv" id="demo-transfer">
+      <header><span class="ttl">2 · Repeated-task improvement and transferable learning</span><span class="flag"><span class="demo-data">Illustrative model</span> not data</span></header>
+      <div class="body split">
+        <div class="ctrl">
+          <p style="margin:0">A learner trains on one task for eight sessions. Two things can grow: familiarity with this task, and the underlying ability. Only the second shows up on a task she has never trained.</p>
+          <label><span>Task familiarity gained per session</span><output id="o-fam">0.25</output><input type="range" id="i-fam" min="0" max="0.5" step="0.05" value="0.25"></label>
+          <label><span>Transferable ability gained per session</span><output id="o-tr">0.03</output><input type="range" id="i-tr" min="0" max="0.25" step="0.01" value="0.03"></label>
+          <label><span>Measurement noise (SD)</span><output id="o-noise">0.1</output><input type="range" id="i-noise" min="0" max="0.6" step="0.05" value="0.1"></label>
+          <div style="display:flex;gap:8px;flex-wrap:wrap" class="no-print"><button class="btn sm" data-preset="0.3,0.0">Familiarity only</button><button class="btn sm" data-preset="0.05,0.15">Mostly real learning</button><button class="btn sm" data-preset="0.25,0.03">Typical mix</button></div>
+          <p class="small" style="margin:0" id="t-verdict"></p>
+        </div>
+        <svg class="chart" id="c-transfer" viewBox="0 0 560 320" role="img" aria-label="Score on the trained task and on an untrained task over eight sessions"></svg>
+      </div>
+      <footer>Assumptions: familiarity saturates (each session adds a share of what is left); ability grows linearly; both tasks measure the same ability with independent noise. On the trained task alone the three presets look alike. Only the untrained task separates them. That is the study design I want to run with real children.</footer>
+    </div>
+
+    <!-- F. limitations -->
+    <h3 id="tg-limits" class="rv"><span class="sec-letter">F · RESEARCH LIMITATIONS</span>What this work cannot claim.</h3>
+    <div class="grid g2">
+      <div class="rv">
+        <h4>Simulated, not representative, data</h4>
+        <p>All quantitative results come from simulated players whose behaviour follows my assumptions. The norms are developer estimates of developmental trends. Until norms are collected in Kazakh, Russian and English, every comparison with "people of the same age" is provisional, and the reports say so.</p>
+        <h4 style="margin-top:20px">Task performance is not transferable ability</h4>
+        <p>A game score reflects the device, the language of play, tiredness and practice as well as ability. The platform records these but does not correct for them. It has no untrained transfer tasks yet, so it cannot separate learning from familiarity.</p>
+      </div>
+      <div class="rv">
+        <h4>Longitudinal study and independent validation are missing</h4>
+        <p>Retest reliability, sensitivity and specificity of the screening signals, and equivalence across languages have not been measured. They need a longitudinal design and an independent criterion, which I cannot build alone.</p>
+        <h4 style="margin-top:20px">Limits of the adaptive method itself</h4>
+        <p>A staircase assumes ability is stable during a game and resolves it only to about one level. One short session gives wide intervals. Signals that rest on one game cannot exceed the lowest level. The estimate of possible conditions uses frequencies from studies of similar tests, not from this system.</p>
+      </div>
+    </div>
+
+    <!-- G. Cyborg Psychology -->
+    <div class="grid g-5-7" style="margin-top:64px" id="tg-cyborg">
+      <div class="rv"><span class="tag cy">Cyborg Psychology</span>
+        <h3 style="margin-top:14px"><span class="sec-letter">G · CONNECTION</span>An adaptive system is already shaping the person it measures.</h3></div>
+      <div class="rv">
+        <p>TalentGrow adjusts itself to the player after every answer. From the player's side this is an environment that always sits at the edge of what she can do. Read next to the group's work on how AI systems change thinking and learning, this is not a neutral measuring device. It is a small human–AI loop.</p>
+        <p>Three design decisions in the platform come from taking that seriously:</p>
+        <ul>
+          <li><b>Two operating points.</b> Measurement holds the player near 71% correct. Practice holds her near 84%, close to the "85% rule" for optimal learning (Wilson et al., 2019). That rule was derived for learning models. Whether it holds for children's cognitive games is untested; I use it as a design target, not a finding.</li>
+          <li><b>Practice never becomes measurement.</b> Practice runs are stored only as time, trial count and hit rate. The server refuses a practice result sent as a measurement.</li>
+          <li><b>No generative AI in the assessment.</b> Scores come from fixed, tested formulas. An optional AI-written summary of a report exists, is off by default, is labelled as a draft, and is discarded if it names a diagnosis.</li>
+        </ul>
+        <p>The open question that connects to the group: when a child improves with an adaptive system beside her, what part of the improvement belongs to her when the system is taken away?</p>
+      </div>
+    </div>
+
+    <!-- H. Personal Robots -->
+    <div class="grid g-5-7" style="margin-top:64px" id="tg-robots">
+      <div class="rv"><span class="tag ro">Personal Robots</span>
+        <h3 style="margin-top:14px"><span class="sec-letter">H · CONNECTION</span>Ten animal keepers, and what a companion is allowed to reward.</h3></div>
+      <div class="rv">
+        <p>Each game world has an animal who lives there: an owl with a lantern, a crab on a beach, a hedgehog, a fennec fox. The animal introduces the world, watches the child play and reacts in the same way to right and wrong answers, so that it never gives the answer away. When the child finishes a world, its keeper becomes a friend on the shelf at home.</p>
+        <p>Friendship is given for finishing, never for score, speed or days in a row. The rule rests on one idea, which long-term child–robot studies such as those of this group take seriously: a companion shapes what a child thinks the activity is for. A companion that rewards high scores teaches a child to chase scores.</p>
+        <p>These are drawn characters with scripted behaviour, not social robots and not responsive agents. What I want to study is the step I could not take: how a companion that responds to the child's effort, hesitation or frustration changes persistence and learning, and where support turns into dependence.</p>
+      </div>
+    </div>
+    <div class="keepers rv" aria-label="The ten animal keepers, cropped from the game screens">
+      <figure><img src="assets/img/keeper-reaction_storm.webp" alt="Owl with a lantern"><figcaption><b>Uki the owl</b>Reaction Storm</figcaption></figure>
+      <figure><img src="assets/img/keeper-memory_matrix.webp" alt="Purple crab"><figcaption><b>Kiki the crab</b>Memory Matrix</figcaption></figure>
+      <figure><img src="assets/img/keeper-pattern_prophet.webp" alt="Hedgehog with a scarf"><figcaption><b>Tiko the hedgehog</b>Pattern Prophet</figcaption></figure>
+      <figure><img src="assets/img/keeper-word_weaver.webp" alt="Lamb"><figcaption><b>Kozy the lamb</b>Word Weaver</figcaption></figure>
+      <figure><img src="assets/img/keeper-social_mirror.webp" alt="Gull in a knitted hat"><figcaption><b>Lulu the gull</b>Social Mirror</figcaption></figure>
+      <figure><img src="assets/img/keeper-shadow_architect.webp" alt="Fennec fox"><figcaption><b>The fennec fox</b>Shadow Architect</figcaption></figure>
+      <figure><img src="assets/img/keeper-frequency_finder.webp" alt="Ginger cat with a scarf"><figcaption><b>The cat</b>Frequency Finder</figcaption></figure>
+      <figure><img src="assets/img/keeper-number_architect.webp" alt="Beaver in a hard hat"><figcaption><b>The beaver</b>Number Architect</figcaption></figure>
+      <figure><img src="assets/img/keeper-chaos_controller.webp" alt="Marmot holding a kite string"><figcaption><b>The marmot</b>Chaos Controller</figcaption></figure>
+      <figure><img src="assets/img/keeper-memory_palace.webp" alt="Mouse with a lantern"><figcaption><b>The mouse</b>Memory Palace</figcaption></figure>
+    </div>
+    <p class="small rv" style="margin-top:14px">All ten characters are drawn in code and cropped here from the real game screens.</p>
+  </div>
+</section>
+
+<!-- ============================================================ 04 STRESS -->
+<section class="page" id="stress">
+  <div class="wrap">
+    <div class="mast"><span><b>Project 2</b> · Team lead · KBTU, 2025</span><span>04 / Student stress detection</span></div>
+    <div class="grid g-7-5">
+      <div>
+        <h2 class="rv">Multimodal student stress detection: two signals that never met.</h2>
+        <p class="lead rv" style="margin-top:22px">A course project that combined daily-life data with voice features. Its most useful result is a precise account of why its headline number should not be trusted far.</p>
+      </div>
+      <dl class="kv rv">
+        <dt>My role</dt><dd>Team lead.</dd>
+        <dt>Team</dt><dd>Developed collaboratively as a university project.</dd>
+        <dt>Stack</dt><dd>Python, scikit-learn, librosa, TensorFlow / Keras.</dd>
+        <dt>Recognition</dt><dd>Best Social Project nomination.</dd>
+      </dl>
+    </div>
+
+    <div class="grid g2" style="margin-top:8px">
+      <div class="rv">
+        <h3>Motivation</h3>
+        <p>Students rarely report stress until it has cost them something. Questionnaires depend on willingness to answer. We asked whether two passive sources, how a student's day is spent and how the voice sounds, could together indicate elevated stress earlier than self-report.</p>
+        <h3>Data sources and features</h3>
+        <table>
+          <thead><tr><th>Stream</th><th>Source</th><th>Features</th></tr></thead>
+          <tbody>
+            <tr><td>Lifestyle</td><td>Public student lifestyle dataset, 2,000 records</td><td>Daily hours of study, sleep, social and physical activity, extracurriculars; GPA; stress label (low, moderate, high)</td></tr>
+            <tr><td>Voice</td><td>RAVDESS, 24 professional actors, 1,440 speech clips; 1,056 used</td><td>60 MFCCs per clip, averaged over time. Neutral, calm, happy → "low stress". Sad, angry, fearful → "high stress". Disgust and surprise excluded.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="rv">
+        <h3>Results as measured</h3>
+        <p><span class="real-data">Experimental result</span></p>
+        <table>
+          <thead><tr><th>Model</th><th>Stream</th><th class="num">Test n</th><th class="num">Accuracy</th></tr></thead>
+          <tbody>
+            <tr><td>Logistic regression</td><td>Lifestyle</td><td class="num">400</td><td class="num">0.85</td></tr>
+            <tr><td>Decision tree, depth 2</td><td>Lifestyle</td><td class="num">400</td><td class="num">0.84</td></tr>
+            <tr><td>SVM, RBF kernel</td><td>Lifestyle</td><td class="num">400</td><td class="num">0.94</td></tr>
+            <tr><td><b>Deep 1D-CNN</b></td><td><b>Voice</b></td><td class="num"><b>212</b></td><td class="num"><b>0.84</b></td></tr>
+          </tbody>
+        </table>
+        <p class="small" style="margin-top:10px">Voice model on the held-out split: precision 0.85 / 0.84 and recall 0.80 / 0.88 for low / high stress. Unsupervised analysis of the lifestyle data (k-means, hierarchical, DBSCAN) found weak cluster structure: best silhouette 0.20.</p>
+      </div>
+    </div>
+
+    <h3 class="rv">Voice-processing pipeline</h3>
+    <div class="pipe rv">
+      <div><span class="k">01</span><b>Load</b><span>Speech clip resampled to 22,050 Hz</span></div>
+      <div><span class="k">02</span><b>Trim and pad</b><span>Skip 0.5 s, keep 3 s, zero-pad shorter clips</span></div>
+      <div><span class="k">03</span><b>MFCC</b><span>60 coefficients per frame</span></div>
+      <div><span class="k">04</span><b>Pool</b><span>Mean over time: one 60-value vector per clip</span></div>
+      <div><span class="k">05</span><b>1D-CNN</b><span>Three convolutional blocks, two dense layers</span></div>
+      <div><span class="k">06</span><b>Fuse</b><span>Average with the lifestyle model's risk</span></div>
+    </div>
+
+    <h3 class="rv">Deep 1D-CNN architecture</h3>
+    <div class="cnn rv">
+      <svg viewBox="0 0 1080 250" role="img" aria-label="Network: input of 60 values; three convolutional blocks with 64, 128 and 256 filters, each with batch normalisation, max pooling and dropout; flatten; dense 128 and dense 64; sigmoid output.">
+        <defs><marker id="ah2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#15140f"/></marker></defs>
+        <g font-size="12">
+          <g><rect x="4" y="60" width="26" height="150" fill="#fbfaf6" stroke="#15140f"/><text x="17" y="230" text-anchor="middle" font-family="Plex Mono" font-size="10.5">60 × 1</text><text x="17" y="48" text-anchor="middle" font-weight="600">Input</text></g>
+          <g><rect x="92" y="60" width="150" height="150" rx="5" fill="#fbfaf6" stroke="#15140f"/><text x="167" y="48" text-anchor="middle" font-weight="600">Block 1</text><text x="104" y="86">Conv1D · 64 filters</text><text x="104" y="106" fill="#6f6a5f">kernel 5, ReLU</text><text x="104" y="132">Batch norm</text><text x="104" y="156">Max pool 2</text><text x="104" y="180">Dropout 0.2</text><text x="167" y="230" text-anchor="middle" font-family="Plex Mono" font-size="10.5">30 × 64</text></g>
+          <g><rect x="296" y="60" width="150" height="150" rx="5" fill="#fbfaf6" stroke="#15140f"/><text x="371" y="48" text-anchor="middle" font-weight="600">Block 2</text><text x="308" y="86">Conv1D · 128 filters</text><text x="308" y="106" fill="#6f6a5f">kernel 5, ReLU</text><text x="308" y="132">Batch norm</text><text x="308" y="156">Max pool 2</text><text x="308" y="180">Dropout 0.3</text><text x="371" y="230" text-anchor="middle" font-family="Plex Mono" font-size="10.5">15 × 128</text></g>
+          <g><rect x="500" y="60" width="150" height="150" rx="5" fill="#fbfaf6" stroke="#15140f"/><text x="575" y="48" text-anchor="middle" font-weight="600">Block 3</text><text x="512" y="86">Conv1D · 256 filters</text><text x="512" y="106" fill="#6f6a5f">kernel 3, ReLU</text><text x="512" y="132">Batch norm</text><text x="512" y="156">Max pool 2</text><text x="512" y="180">Dropout 0.3</text><text x="575" y="230" text-anchor="middle" font-family="Plex Mono" font-size="10.5">7 × 256</text></g>
+          <g><rect x="704" y="60" width="150" height="150" rx="5" fill="#fbfaf6" stroke="#15140f"/><text x="779" y="48" text-anchor="middle" font-weight="600">Dense head</text><text x="716" y="86">Flatten</text><text x="716" y="110">Dense 128 · ReLU</text><text x="716" y="130" fill="#6f6a5f">batch norm, dropout 0.2</text><text x="716" y="156">Dense 64 · ReLU</text><text x="716" y="176" fill="#6f6a5f">dropout 0.2</text></g>
+          <g><rect x="908" y="100" width="168" height="70" rx="5" fill="#15140f"/><text x="992" y="130" text-anchor="middle" fill="#f6f3ed" style="fill:#f6f3ed" font-weight="600">Sigmoid</text><text x="992" y="150" text-anchor="middle" style="fill:#b9b3a5">P(high stress)</text><text x="992" y="48" text-anchor="middle" font-weight="600">Output</text></g>
+          <path d="M30 135h62M242 135h54M446 135h54M650 135h54M854 135h54" stroke="#15140f" fill="none" marker-end="url(#ah2)"/>
+        </g>
+      </svg>
+      <p class="small">Training: Adam, binary cross-entropy, batch 32, up to 60 epochs, early stopping (patience 10) and learning-rate reduction on plateau. 844 training clips, 212 test clips, stratified random split.</p>
+    </div>
+
+    <!-- stress demo -->
+    <div class="demo rv" id="demo-stress">
+      <header><span class="ttl">The voice pipeline, running in your browser</span><span class="flag"><span class="demo-data">Demonstration</span> not the trained model</span></header>
+      <div class="body split">
+        <div class="ctrl">
+          <p style="margin:0">A synthetic voice-like signal is generated here and passed through the same steps as in the project: framing, spectrum, mel filterbank, MFCC, mean over time. Change the signal and watch the features move.</p>
+          <label><span>Pitch (Hz)</span><output id="o-f0">180</output><input type="range" id="i-f0" min="90" max="320" step="5" value="180"></label>
+          <label><span>Pitch variability</span><output id="o-jit">0.15</output><input type="range" id="i-jit" min="0" max="0.6" step="0.05" value="0.15"></label>
+          <label><span>Loudness</span><output id="o-amp">0.5</output><input type="range" id="i-amp" min="0.1" max="1" step="0.05" value="0.5"></label>
+          <label><span>Speech rate (syllables / s)</span><output id="o-rate">4</output><input type="range" id="i-rate" min="2" max="8" step="0.5" value="4"></label>
+          <div style="display:flex;gap:8px;flex-wrap:wrap" class="no-print"><button class="btn sm" id="s-play">Play the signal</button><button class="btn sm" id="s-mic">Use my microphone (3 s)</button></div>
+          <p class="small" id="s-mic-note" style="margin:0">Microphone audio is processed on this page only and is not stored or sent anywhere.</p>
+        </div>
+        <div>
+          <canvas id="c-wave" width="560" height="90" aria-label="Waveform"></canvas>
+          <canvas id="c-spec" width="560" height="150" aria-label="Mel spectrogram" style="margin-top:8px"></canvas>
+          <canvas id="c-mfcc" width="560" height="90" aria-label="Sixty MFCC values averaged over time" style="margin-top:8px"></canvas>
+          <p class="small" style="margin:6px 0 0">Top: waveform. Middle: mel spectrogram. Bottom: the 60 time-averaged MFCC values the network receives.</p>
+        </div>
+      </div>
+      <div class="body split" style="border-top:1px solid var(--rule)">
+        <div class="ctrl">
+          <h4 style="margin:0">Illustrative fusion interface</h4>
+          <label><span>Study hours per day</span><output id="o-study">6</output><input type="range" id="i-study" min="2" max="10" step="0.5" value="6"></label>
+          <label><span>Sleep hours per day</span><output id="o-sleep">7</output><input type="range" id="i-sleep" min="3" max="10" step="0.5" value="7"></label>
+          <p class="small" style="margin:0">The project fused the streams by averaging: (lifestyle risk + voice probability) / 2, threshold 0.5. This panel reproduces that rule with <b>hand-set illustrative scores</b>, so that the fusion logic is visible. It does not contain the trained SVM or CNN and its output means nothing about a real person.</p>
+        </div>
+        <div>
+          <div class="bars">
+            <div class="row"><span>Lifestyle score</span><div class="track"><div class="fill" id="b-life"></div></div><span class="mono" id="v-life"></span></div>
+            <div class="row"><span>Voice score</span><div class="track"><div class="fill" id="b-voice"></div></div><span class="mono" id="v-voice"></span></div>
+            <div class="row"><span><b>Fused (mean)</b></span><div class="track"><div class="fill" id="b-fused"></div></div><span class="mono" id="v-fused"></span></div>
+          </div>
+          <p class="small" style="margin-top:12px">Illustrative scores: lifestyle rises with study hours and falls with sleep; voice rises with pitch, variability and loudness. These directions are plausible, not learned.</p>
+        </div>
+      </div>
+      <footer>Actual experimental results are in the table above and are marked "Experimental result". Everything inside this frame is a demonstration.</footer>
+    </div>
+
+    <h3 class="rv">Why 84% says less than it seems</h3>
+    <div class="grid g3">
+      <div class="card rv"><h4>24 actors, random split</h4><p class="small" style="color:var(--soft)">The same actors appear in training and test clips. The network can learn each voice, so the test partly measures recognition of speakers it has already heard. A split by actor would be the honest test and would very likely score lower.</p></div>
+      <div class="card rv"><h4>Acted emotion is a proxy</h4><p class="small" style="color:var(--soft)">Actors performed sadness, anger and fear on two fixed sentences. We relabelled those as "high stress". Acted emotion is not physiological stress, and none of the speakers was a stressed student.</p></div>
+      <div class="card rv"><h4>The modalities were never paired</h4><p class="small" style="color:var(--soft)">Voice clips and lifestyle records come from different people. No individual has both. The fusion step therefore averages two unrelated predictions; it could not learn any relationship between the streams.</p></div>
+    </div>
+    <div class="grid g2" style="margin-top:20px">
+      <div class="rv">
+        <h4>Further limits I found on review</h4>
+        <ul class="small" style="color:var(--soft);padding-left:18px">
+          <li>The test split was also used for early stopping, so 84% is slightly optimistic even for this dataset.</li>
+          <li>Averaging MFCCs over time removes rhythm and pauses, which carry much of what stress does to speech.</li>
+          <li>On the lifestyle data a tree ensemble reached 100%. That means the stress label is close to a fixed rule on the same columns, so the lifestyle accuracy is not evidence of predicting stress.</li>
+          <li>The system is not a validated stress detector, clinical or otherwise.</li>
+        </ul>
+      </div>
+      <div class="rv">
+        <h4>What I would do differently</h4>
+        <ul class="small" style="color:var(--soft);padding-left:18px">
+          <li>Collect both streams from the same people, with consent, and a self-report or physiological reference.</li>
+          <li>Split by speaker; report by-speaker variance, not one accuracy.</li>
+          <li>Keep the time axis: sequence models on frame-level features.</li>
+          <li>Learn the fusion, and measure what each modality adds over the other.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid g-5-7" style="margin-top:64px" id="stress-connection">
+      <div class="rv"><span class="tag mu">Multisensory Intelligence</span>
+        <h3 style="margin-top:14px">Connection: fusion without alignment is not multimodal learning.</h3></div>
+      <div class="rv">
+        <p>The project taught me the difference between using two modalities and learning across them. Our late fusion treats the streams as independent votes. The research in this group asks the harder questions: how heterogeneous signals are aligned, what each contributes that the other does not, and how a representation generalises to people and sensors it has not seen.</p>
+        <p>Our data made those questions impossible to ask, because alignment needs paired observations of the same person. That is now the first thing I look for in a multimodal dataset.</p>
+        <p><b>Exploratory direction.</b> <span class="tag s-plan">Planned</span> Camera- and device-based signals during a task, such as gaze on screen, touch kinematics and response timing, could be a third stream that is naturally paired with behaviour. No camera-based stress model was built in this project. In TalentGrow I built a consent-gated research module that computes such features on the device and sends only a whitelist of numbers; it is a data-collection tool, not a model.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 05 FUTURE -->
+<section class="page" id="future">
+  <div class="wrap">
+    <div class="mast"><span><b>Research interests and future directions</b></span><span>05 / Questions</span></div>
+    <h2 class="rv">Four questions I want to work on next.</h2>
+    <ol class="q-list">
+      <li class="rv"><h3>How can genuine learning be told apart from improved performance caused by repeated interaction with an AI system?</h3><p>A design with trained and untrained tasks, delayed retest, and removal of the system. TalentGrow already separates practice from measurement and logs prior practice; it lacks transfer tasks and real participants. <span class="tag cy" style="margin-left:4px">Cyborg Psychology</span></p></li>
+      <li class="rv"><h3>How should adaptive AI support a child's cognitive development without replacing independent thinking?</h3><p>Which kinds of help leave a trace in the child and which are only borrowed for the session. Whether the 85% operating point that suits learning models suits children, and for which tasks. <span class="tag cy" style="margin-left:4px">Cyborg Psychology</span></p></li>
+      <li class="rv"><h3>How do digital companions influence learning and human–computer interaction?</h3><p>What a companion should respond to, effort or outcome, and how that changes persistence. When attachment to a companion supports a child and when it becomes the reason to play. <span class="tag ro" style="margin-left:4px">Personal Robots</span></p></li>
+      <li class="rv"><h3>How can multimodal data give more reliable insight into behaviour and cognition?</h3><p>Paired, consented signals from the same person; alignment before fusion; an explicit account of what each modality adds and for whom it fails. <span class="tag mu" style="margin-left:4px">Multisensory Intelligence</span></p></li>
+    </ol>
+    <p class="rv" style="margin-top:28px;max-width:70ch">What I bring is a working platform in three languages, the habit of labelling what is simulated, and experience shipping systems that other people depend on. What I need is training in experimental design with children, psychometrics on real data, and multimodal modelling. Those are the reasons for this application.</p>
+  </div>
+</section>
+
+<!-- ============================================================ 06 MATERIALS -->
+<section class="page" id="materials">
+  <div class="wrap">
+    <div class="mast"><span><b>Materials and links</b></span><span>06 / Links</span></div>
+    <div class="grid g-7-5">
+      <h2 class="rv">Everything behind the claims.</h2>
+      <p class="lead rv">The demo runs on synthetic data only. The first load of the live system can take up to a minute.</p>
+    </div>
+    <div class="links rv" id="links"></div>
+    <p class="small rv" style="margin-top:22px" id="demo-note"></p>
+    <p class="small" style="margin-top:44px;border-top:1px solid var(--rule);padding-top:16px">Aruzhan Serikbayeva · Almaty, Kazakhstan · Portfolio for the MIT Media Lab, Program in Media Arts and Sciences, 2026. Screenshots are from the running system with synthetic data. Simulated results are labelled as simulated.</p>
+  </div>
+</section>
+
+</main>
+
+<script src="js/links.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/demos.js"></script>
+</body>
+</html>
