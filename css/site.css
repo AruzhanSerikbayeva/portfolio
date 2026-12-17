@@ -283,3 +283,10 @@ figcaption { font-size: 12.5px; color: var(--muted); margin-top: 9px; line-heigh
   .grid { gap: 16pt; }
 }
 .print-only { display: none; }
+
+/* film */
+.film { margin: 8px 0 40px; }
+.film video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; border: 1px solid var(--rule); }
+.film figcaption { font-size: 13.5px; color: var(--muted); margin-top: 9px; max-width: 80ch; }
+.film figcaption b { color: var(--ink); font-weight: 600; }
+@media print { .film { display: none; } }
