@@ -14,7 +14,7 @@ window.PORTFOLIO_LINKS = [
   { kind: 'System portfolio · 04', title: 'System presentation (12 slides)', url: 'files/TalentGrow_Presentation.pdf', note: 'PDF to view' },
   { kind: 'System portfolio · 04', title: 'System presentation, editable', url: 'files/TalentGrow_System_Presentation.pptx', note: 'PowerPoint, download' },
   { kind: 'System portfolio · 05', title: 'Animated system overview (78 s)', url: 'files/TalentGrow_Animated_Overview.mp4', note: 'MP4, synthetic voice' },
-  { kind: 'Video', title: 'TalentGrow film (88 s)', url: 'files/TalentGrow_Film_EN.mp4', note: 'MP4, games, vision check, how it is calculated' },
+  { kind: 'Video', title: 'TalentGrow film (1 min)', url: 'files/TalentGrow_Film_EN.mp4', note: 'MP4, games, vision check, how it is calculated' },
   { kind: 'Video', title: 'TalentGrow walkthrough (4 min)', url: 'files/TalentGrow_Walkthrough.mp4', note: 'MP4, screen recording' },
   { kind: 'Documentation', title: 'TalentGrow handbook', url: 'files/TalentGrow_Handbook.pdf', note: 'PDF, 40 pages' },
   { kind: 'Report', title: 'Multimodal stress detection: project report', url: 'files/Stress_Detection_Report.pdf', note: 'PDF' },
